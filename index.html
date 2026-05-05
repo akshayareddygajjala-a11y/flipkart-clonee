@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Flipkart Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Flipkart</div>
+
+  <input id="search" type="text" placeholder="Search for products">
+
+  <div class="user">
+    <span id="user-name"></span>
+    <button onclick="login()">Login</button>
+    <button onclick="logout()">Logout</button>
+  </div>
+</header>
+
+<div class="banner">
+  <h2>Big Billion Days Sale 🎉</h2>
+</div>
+
+<div class="categories">
+  <div>Mobiles</div>
+  <div>Electronics</div>
+  <div>Fashion</div>
+  <div>Home</div>
+</div>
+
+<section class="products" id="product-list"></section>
+
+<div class="cart">
+  <h2>Cart 🛒</h2>
+  <ul id="cart-items"></ul>
+  <p>Total: ₹<span id="total">0</span></p>
+  <button onclick="goToCheckout()">Checkout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

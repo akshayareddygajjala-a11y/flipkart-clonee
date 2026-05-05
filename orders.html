@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Orders</title>
+</head>
+<body>
+
+<h2>Your Orders 📦</h2>
+<ul id="orders"></ul>
+
+<script>
+let orders = JSON.parse(localStorage.getItem("orders")) || [];
+const list = document.getElementById("orders");
+
+orders.forEach(item => {
+  const li = document.createElement("li");
+  li.textContent = item.name + " - ₹" + item.price;
+  list.appendChild(li);
+});
+</script>
+
+</body>
+</html>

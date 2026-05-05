@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Checkout</title>
+</head>
+<body>
+
+<h2>Checkout 🧾</h2>
+<ul id="list"></ul>
+<h3>Total: ₹<span id="total"></span></h3>
+
+<button onclick="goToPayment()">Proceed to Payment</button>
+
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let total = 0;
+
+cart.forEach(item => {
+  document.getElementById("list").innerHTML += `<li>${item.name} - ₹${item.price}</li>`;
+  total += item.price * item.qty;
+});
+
+document.getElementById("total").textContent = total;
+
+function goToPayment() {
+  window.location.href = "payment.html";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Payment 💳</h2>
+
+<button onclick="pay()">Pay Now</button>
+
+<script>
+function pay() {
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  localStorage.setItem("orders", JSON.stringify(cart));
+  localStorage.removeItem("cart");
+  window.location.href = "success.html";
+}
+</script>
+
+</body>
+</html>
